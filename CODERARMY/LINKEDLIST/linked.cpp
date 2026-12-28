@@ -10,21 +10,21 @@ class Node{
     }
 };
 int main(){
-    Node* head;
-    head=NULL;
+    Node* head=new Node(0);
+    //head=NULL;
     int arr[]={1,2,3,4,5};
+    //insert at start
     for(int i=0;i<5;i++){
         if(head==NULL){
             head=new Node(arr[i]);
         }
         else{
-            Node* temp=head;
-            while(temp->next!=NULL){
-                temp=temp->next;
-            }
-            temp->next=new Node(arr[i]);
+            Node* newNode=new Node(arr[i]);
+            newNode->next=head;
+            head=newNode;
         }
 }
+//print the linked list
     Node* temp=head;
     while(temp!=NULL){
         cout<<temp->data<<" ";
