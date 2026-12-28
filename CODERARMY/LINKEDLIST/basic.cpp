@@ -11,11 +11,22 @@ public:
     }
 };
 int main() {
-    Node* head;
-    head =new Node(10);
-    head->next = new Node(20);
-    cout<<head->data<<" ";
-    cout<<head->next->data<<" ";    
+    //static allocation
+    // Node head;
+    // head.data = 10;
+    // head.next=NULL;
+    // cout<<head.data<<"\n";
+
+    //dynamic allocation
+    // Node* head1=new Node();
+    // head1->data = 20;
+    // head1->next = NULL;
+    // cout<<head1->data<<"\n";
+      
+    //using constructor
+    Node* head2=new Node(30);
+    cout<<head2->data<<"\n";
+
     
     return 0;
 }
