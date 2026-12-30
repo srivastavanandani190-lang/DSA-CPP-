@@ -25,8 +25,9 @@ int main(){
             }
          Node * temp=new Node(arr[i]);
          tail->next=temp;
+         // OR tail->next=new Node(arr[i]);
         }
-    }//tail->next=new Node(arr[i]);
+    }
     Node* temp=head;
     while(temp!=NULL){
         cout<<temp->data<<" ";
