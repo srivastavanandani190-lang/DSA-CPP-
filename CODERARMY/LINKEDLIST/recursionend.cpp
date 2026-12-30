@@ -20,8 +20,9 @@ Node* insertEnd(int arr[],int n,int size){
 int main(){
     Node* head;
     head=NULL;
-    int arr[]={1,2,3,4,5};
-    head=insertEnd(arr,0,5);    
+    int arr[]={1,2,3,4,5,6,7,8,9,10};
+    int n=sizeof(arr)/sizeof(arr[0]);
+    head=insertEnd(arr,0,n);    
     
     Node* temp=head;
     while(temp!=NULL){
