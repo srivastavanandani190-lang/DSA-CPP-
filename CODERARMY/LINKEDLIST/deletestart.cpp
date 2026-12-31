@@ -23,6 +23,7 @@ int main(){
     int arr[]={1,2,3,4,5};
     head=insertEnd(arr,0,5);    
     
+    //deleting the first node
     if(head!=NULL){
         Node *temp=head;
         head=head->next;
