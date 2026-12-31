@@ -23,27 +23,29 @@ Node* insertEnd(int arr[], int n, int size){
 
 int main(){
     Node* head = NULL;
-    int arr[] = {1,2,8,9,6};
+    int arr[] = {1,2,8,9,5,6,10};
     
-    head = insertEnd(arr, 0, 5);
+    head = insertEnd(arr, 0,7);
 
-    // 🔥 Correct deletion of last node
+    //Correct deletion of last node
     if(head != NULL){
         // Case 1: Only one node
         if(head->next == NULL){
-            delete head;
+            Node* temp = head;
+            delete temp;
             head = NULL;
         }
+        //more than one node
         else{
-            Node* temp = head;
+            Node* curr = head;
             Node* prev = NULL;
             
-            while(temp->next != NULL){
-                prev = temp;
-                temp = temp->next;
+            while(curr->next != NULL){
+                prev = curr;
+                curr = curr->next;
             }
             
-            delete temp;
+            delete curr;
             prev->next = NULL;
         }
     }
