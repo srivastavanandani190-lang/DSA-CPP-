@@ -25,7 +25,7 @@ int main(){
     int x=3;
     int value=10;
     Node* temp=head;
-        x--;
+        x--;//jump x-1 times to reach the node after which we want to insert the new node
     while(x--){
         temp=temp->next;
     }
